@@ -1,0 +1,5 @@
+{
+  "name": "MA VZ",
+  "description": "An interactive web application for exploring mathematical concepts. It includes tools like a prime factorization calculator, a function graph plotter, a geometry calculator, and an AI-powered math tutor to help users learn and visualize math.",
+  "requestFramePermissions": []
+}

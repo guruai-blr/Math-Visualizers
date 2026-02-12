@@ -1,0 +1,149 @@
+
+{
+  "curriculum": [
+    {
+      "grade": "6",
+      "chapters": [
+        {
+          "uid": "NC06MA01",
+          "title": "Knowing Our Numbers",
+          "topics": ["Large Numbers", "Estimation", "Roman Numerals"],
+          "covered": true,
+          "leibniz_uid": "NC06MA01"
+        },
+        {
+          "uid": "NC06MA02",
+          "title": "Whole Numbers",
+          "topics": ["Number Line", "Properties of Addition/Multiplication", "Patterns"],
+          "covered": true,
+          "leibniz_uid": "NC06MA02"
+        },
+        {
+          "uid": "NC06MA03",
+          "title": "Playing with Numbers",
+          "topics": ["Factors and Multiples", "Prime and Composite", "Divisibility Rules", "HCF & LCM"],
+          "covered": true,
+          "leibniz_uid": "NC06MA03"
+        },
+        {
+          "uid": "NC06MA04",
+          "title": "Basic Geometrical Ideas",
+          "topics": ["Points, Lines, Rays", "Curves", "Polygons", "Angles"],
+          "covered": true,
+          "leibniz_uid": "NC06MA04"
+        },
+        {
+          "uid": "NC06MA05",
+          "title": "Understanding Elementary Shapes",
+          "topics": ["Measuring Angles", "Types of Triangles", "Quadrilaterals", "3D Shapes"],
+          "covered": true,
+          "leibniz_uid": "NC06MA05"
+        },
+        {
+          "uid": "NC06MA07",
+          "title": "Fractions",
+          "topics": ["Number Line", "Equivalent Fractions"],
+          "covered": true,
+          "leibniz_uid": "NC06MA07"
+        },
+        {
+          "uid": "NC06MA10",
+          "title": "Mensuration",
+          "topics": ["Perimeter", "Area of Rectangle/Square"],
+          "covered": true,
+          "leibniz_uid": "NC06MA10"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "chapters": [
+        {
+          "uid": "NC07MA04",
+          "title": "Simple Equations",
+          "topics": ["Setting up Equations", "Solving Equations"],
+          "covered": true,
+          "leibniz_uid": "NC07MA04"
+        },
+        {
+          "uid": "NC07MA11",
+          "title": "Data Handling",
+          "topics": ["Mean, Median, Mode"],
+          "covered": true,
+          "leibniz_uid": "NC07MA11"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "chapters": [
+        {
+          "uid": "NC08MA02",
+          "title": "Linear Equations",
+          "topics": ["Solving Equations", "Variables on both sides"],
+          "covered": true,
+          "leibniz_uid": "NC08MA02"
+        },
+        {
+          "uid": "NC08MA04",
+          "title": "Data Handling",
+          "topics": ["3D Visualization", "Probability"],
+          "covered": true,
+          "leibniz_uid": "NC08MA04"
+        },
+        {
+          "uid": "NC08MA08",
+          "title": "Algebraic Identities",
+          "topics": ["Geometric Proofs of (a+b)^2"],
+          "covered": true,
+          "leibniz_uid": "NC08MA08"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "chapters": [
+        {
+          "uid": "NC09MA02",
+          "title": "Polynomials",
+          "topics": ["Zeros", "Remainder Theorem"],
+          "covered": true,
+          "leibniz_uid": "NC09MA02"
+        },
+        {
+          "uid": "NC09MA05",
+          "title": "Unit Circle",
+          "topics": ["Trigonometry"],
+          "covered": true,
+          "leibniz_uid": "NC09MA05"
+        },
+        {
+          "uid": "NC09MA07",
+          "title": "Coordinate Geometry",
+          "topics": ["Translations", "Plotting"],
+          "covered": true,
+          "leibniz_uid": "NC09MA07"
+        },
+        {
+          "uid": "NC09MA10",
+          "title": "Heron's Formula",
+          "topics": ["Triangle Area"],
+          "covered": true,
+          "leibniz_uid": "NC09MA10"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "chapters": [
+        {
+          "uid": "NC10MA04",
+          "title": "Quadratic Equations",
+          "topics": ["Quadratic Formula"],
+          "covered": true,
+          "leibniz_uid": "NC10MA04"
+        }
+      ]
+    }
+  ]
+}

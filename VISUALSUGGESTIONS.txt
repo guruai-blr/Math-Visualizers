@@ -1,0 +1,93 @@
+{
+  "curriculum": [
+    {
+      "grade": "6",
+      "chapters": [
+        { "uid": "NC06MA01", "title": "Knowing Our Numbers", "concept": "✅ Interactive place value chart shifting digits as the number scales." },
+        { "uid": "NC06MA02", "title": "Whole Numbers", "concept": "✅ Visualizing addition on a number line by hopping a character." },
+        { "uid": "NC06MA03", "title": "Playing with Numbers", "concept": "✅ Interactive factor tree and sieve of Eratosthenes grid." },
+        { "uid": "NC06MA04", "title": "Basic Geometrical Ideas", "concept": "Drag points to dynamically form lines, rays, and line segments." },
+        { "uid": "NC06MA05", "title": "Understanding Elementary Shapes", "concept": "✅ Rotate and explode 3D solids to count faces, edges, and vertices." },
+        { "uid": "NC06MA06", "title": "Integers", "concept": "A vertical sea-level simulation where positive is altitude and negative is depth." },
+        { "uid": "NC06MA07", "title": "Fractions", "concept": "✅ Interactive pizza slices or fraction wall bars to compare sizes." },
+        { "uid": "NC06MA08", "title": "Decimals", "concept": "Zoomable number line showing decimals between integers." },
+        { "uid": "NC06MA09", "title": "Data Handling", "concept": "Convert a table of numbers instantly into a pictograph and bar graph." },
+        { "uid": "NC06MA10", "title": "Mensuration", "concept": "✅ Draggable rectangle corners that update perimeter and area grid tiles in real-time." },
+        { "uid": "NC06MA11", "title": "Algebra", "concept": "Matchstick pattern generator where 'x' defines the number of shapes." },
+        { "uid": "NC06MA12", "title": "Ratio and Proportion", "concept": "Mixing paint colors to visualize ratio consistency." }
+      ]
+    },
+    {
+      "grade": "7",
+      "chapters": [
+        { "uid": "NC07MA01", "title": "Integers", "concept": "Visualizing multiplication of integers using directed jumps on a number line." },
+        { "uid": "NC07MA02", "title": "Fractions and Decimals", "concept": "Overlapping semi-transparent colored rectangles to show area multiplication." },
+        { "uid": "NC07MA03", "title": "Data Handling", "concept": "✅ Drag bars in a graph and watch Mean, Median, and Mode lines shift." },
+        { "uid": "NC07MA04", "title": "Simple Equations", "concept": "✅ A balance scale where adding weights to one side requires balancing the other." },
+        { "uid": "NC07MA05", "title": "Lines and Angles", "concept": "✅ Drag intersecting lines to verify vertically opposite angles are equal." },
+        { "uid": "NC07MA06", "title": "The Triangle and its Properties", "concept": "✅ Dynamic triangle where dragging a vertex updates angle sum and exterior angles." },
+        { "uid": "NC07MA07", "title": "Comparing Quantities", "concept": "Money bags growing over time to visualize Simple Interest." },
+        { "uid": "NC07MA08", "title": "Rational Numbers", "concept": "Zoomable number line emphasizing density of rational numbers between integers." },
+        { "uid": "NC07MA09", "title": "Perimeter and Area", "concept": "Unrolling a circle to visualize circumference and sector rearrangement for area." },
+        { "uid": "NC07MA10", "title": "Algebraic Expressions", "concept": "Algebra tiles allowing grouping of like terms visually." },
+        { "uid": "NC07MA11", "title": "Exponents and Powers", "concept": "Visual folding of paper or stacking blocks to show exponential growth." },
+        { "uid": "NC07MA12", "title": "Symmetry", "concept": "Kaleidoscope tool mirroring drawn lines across symmetry axes." },
+        { "uid": "NC07MA13", "title": "Visualising Solid Shapes", "concept": "Animate 3D shapes unfolding into their 2D nets." }
+      ]
+    },
+    {
+      "grade": "8",
+      "chapters": [
+        { "uid": "NC08MA01", "title": "Rational Numbers", "concept": "Interactive verification of properties using area models." },
+        { "uid": "NC08MA02", "title": "Linear Equations in One Variable", "concept": "✅ Drag-and-drop algebra balance scale to isolate variable x." },
+        { "uid": "NC08MA03", "title": "Understanding Quadrilaterals", "concept": "✅ Flexible linkage model where dragging corners transforms a rectangle to a parallelogram." },
+        { "uid": "NC08MA04", "title": "Data Handling", "concept": "Spinning wheel simulation generating data that populates a histogram in real-time." },
+        { "uid": "NC08MA05", "title": "Squares and Square Roots", "concept": "Arranging dots into perfect squares to visualize n²." },
+        { "uid": "NC08MA06", "title": "Cubes and Cube Roots", "concept": "Building a large cube from unit blocks to visualize n³." },
+        { "uid": "NC08MA07", "title": "Comparing Quantities", "concept": "Dual graphs comparing Simple Interest vs Compound Interest." },
+        { "uid": "NC08MA08", "title": "Algebraic Expressions and Identities", "concept": "✅ Geometric proof of (a+b)² using dissected squares and rectangles." },
+        { "uid": "NC08MA09", "title": "Mensuration", "concept": "Filling a cylinder with liquid to demonstrate volume vs surface area." },
+        { "uid": "NC08MA10", "title": "Exponents and Powers", "concept": "Zooming in/out on a scale to visualize powers of 10." },
+        { "uid": "NC08MA11", "title": "Direct and Inverse Proportions", "concept": "Interactive graph showing difference between linear and hyperbola curves." },
+        { "uid": "NC08MA12", "title": "Factorisation", "concept": "Reverse algebra tiles: Arranging set area back into a rectangle to find sides." },
+        { "uid": "NC08MA13", "title": "Introduction to Graphs", "concept": "Plotting a journey (Distance vs Time) interactive map." }
+      ]
+    },
+    {
+      "grade": "9",
+      "chapters": [
+        { "uid": "NC09MA01", "title": "Number Systems", "concept": "Infinite zoom number line to locate Root 2 using geometric construction." },
+        { "uid": "NC09MA02", "title": "Polynomials", "concept": "✅ Manipulate curve to see intersection with X-axis (Zeros) change." },
+        { "uid": "NC09MA03", "title": "Coordinate Geometry", "concept": "City map simulation finding locations using (x, y) coordinates." },
+        { "uid": "NC09MA04", "title": "Linear Equations in Two Variables", "concept": "Adjusting slope/intercept to see line rotate and shift." },
+        { "uid": "NC09MA05", "title": "Introduction to Euclid's Geometry", "concept": "Visual proof of axioms using balance bars." },
+        { "uid": "NC09MA06", "title": "Lines and Angles", "concept": "Drag transversal across parallel lines to highlight equal alternate angles." },
+        { "uid": "NC09MA07", "title": "Triangles", "concept": "Superimposing two triangles to verify congruence criteria." },
+        { "uid": "NC09MA08", "title": "Quadrilaterals", "concept": "Connecting midpoints to reveal Varignon's Theorem." },
+        { "uid": "NC09MA09", "title": "Circles", "concept": "Dragging point on major arc to show angle remains constant." },
+        { "uid": "NC09MA10", "title": "Heron's Formula", "concept": "✅ Calculating area dynamically as triangle shape deforms." },
+        { "uid": "NC09MA11", "title": "Surface Areas and Volumes", "concept": "Peeling the surface of a sphere to cover 4 circles." },
+        { "uid": "NC09MA12", "title": "Statistics", "concept": "Adjusting bin width of a histogram to see distribution shift." }
+      ]
+    },
+    {
+      "grade": "10",
+      "chapters": [
+        { "uid": "NC10MA01", "title": "Real Numbers", "concept": "Visualizing prime factorization trees merging to form HCF and LCM." },
+        { "uid": "NC10MA02", "title": "Polynomials", "concept": "Parabola morphing: Seeing vertex and intercepts shift with coefficients." },
+        { "uid": "NC10MA03", "title": "Pair of Linear Equations in Two Variables", "concept": "Intersecting lines: Drag lines to see unique/infinite/none solution states." },
+        { "uid": "NC10MA04", "title": "Quadratic Equations", "concept": "✅ Visualizing the Discriminant as a gauge." },
+        { "uid": "NC10MA05", "title": "Arithmetic Progressions", "concept": "Stacking staircases of blocks to derive Sum formula." },
+        { "uid": "NC10MA06", "title": "Triangles", "concept": "Dragging line parallel to base to verify Thales Theorem." },
+        { "uid": "NC10MA07", "title": "Coordinate Geometry", "concept": "Interactive dividing point sliding along a segment for Section Formula." },
+        { "uid": "NC10MA08", "title": "Introduction to Trigonometry", "concept": "✅ Unit circle interactive: sin, cos change dynamically." },
+        { "uid": "NC10MA09", "title": "Some Applications of Trigonometry", "concept": "Theodolite simulation: Sighting top of a tower to calculate height." },
+        { "uid": "NC10MA10", "title": "Circles", "concept": "Dragging point P to see tangent segments PA and PB remain equal." },
+        { "uid": "NC10MA11", "title": "Areas Related to Circles", "concept": "✅ Pizza slice interaction: Adjusting slice angle computes sector area." },
+        { "uid": "NC10MA12", "title": "Surface Areas and Volumes", "concept": "Morphing animation: Recasting metal sphere into cylinder." },
+        { "uid": "NC10MA13", "title": "Statistics", "concept": "Effect of outliers: Seeing Mean shift while Median stays stable." },
+        { "uid": "NC10MA14", "title": "Probability", "concept": "✅ Monte Carlo simulation: Convergence of frequency to 0.5." }
+      ]
+    }
+  ]
+}
